@@ -10,7 +10,7 @@ Recent fee changes
 Find a list of our recent fee changes and related instructions.
 2026 fee changes
 2026-12-01: Inadmissibility fees increase
-We’re increasing inadmissibility fees on December 1, 2026.
+We increased inadmissibility fees on December 1, 2026.
 Fee name
 Old fee
 New fee
@@ -45,7 +45,7 @@ This includes both the restoration fee and the study permit fee
 $396.25
 $400.50
 2026-12-01: International Experience Canada fee increase
-We’re increasing the International Experience Canada fee on December 1, 2026.
+We increased the International Experience Canada fee on December 1, 2026.
 Fee name
 Old fee
 New fee
@@ -406,4 +406,4 @@ Submit your receipt
 Follow the instructions in the request we sent you.
 Page details
 Date modified:
-2026-11-25
+2026-12-01
