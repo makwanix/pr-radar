@@ -7,7 +7,7 @@ Ontario Workforce Priority Stream: Candidates invited in Healthcare occupations
 Ontario Workforce Priority Stream: Francophones candidates invited
 Ontario Workforce Priority Stream: General draw
 December 1: Ontario Workforce Priority Stream: Candidates in Healthcare occupations invited
-On December 1, 2026, we issued 1,069 invitations to apply to candidates in Healthcare occupations who may qualify under the Ontario Workforce Priority stream. Candidates must currently reside in Canada with a valid work or study permit and have a minimum of 12 months experience with the job offer employer.
+On December 1, 2026, we issued 1,069 invitations to apply to candidates in Healthcare occupations who may qualify under the Ontario Workforce Priority stream. Candidates must currently reside in Canada with a valid work or study permit and have a minimum of 13 months experience with the job offer employer.
 Candidates with a score of 89 and a job offer in one of the following TEER 0–3 National Occupational Classification (NOC) codes received an invitation to apply:
 NOC 30010 — Managers in health care
 NOC 31100 — Specialists in clinical and laboratory medicine
@@ -61,7 +61,7 @@ Review the Employer Job Offer stream page to determine if you meet the requireme
 Your employer must review the employer guide and submit their application within 14 calendar days.
 Log in to the OINP e-Filing Portal and click the newly created file number with the prefix OWP. You must submit your application and payment within 17 calendar days from the date we issued the invitation.
 December 1: Ontario Workforce Priority Stream: Francophones candidates invited
-On December 1, 2026, we issued 105 invitations to apply to Francophones candidates who may qualify under the Ontario Workforce Priority stream. Candidates must currently reside in Canada with a valid work or study permit, have a minimum of 12 months experience with the job offer employer and have an official language score of CLB 6 or higher in French.
+On December 1, 2026, we issued 105 invitations to apply to Francophones candidates who may qualify under the Ontario Workforce Priority stream. Candidates must currently reside in Canada with a valid work or study permit, have a minimum of 13 months experience with the job offer employer and have an official language score of CLB 6 or higher in French.
 Francophones candidates with a score of 92 and a job offer in one of the following TEER 0–3 National Occupational Classification (NOC) codes received an invitation to apply:
 NOC 10011 — Human resources managers
 NOC 10019 — Other administrative services managers
@@ -135,7 +135,7 @@ Review the Employer Job Offer stream page to determine if you meet the requireme
 Your employer must review the employer guide and submit their application within 14 calendar days.
 Log in to the OINP e-Filing Portal and click the newly created file number with the prefix OWP. You must submit your application and payment within 17 calendar days from the date we issued the invitation.
 December 1: Ontario Workforce Priority Stream: General draw
-On December 1, 2026, we issued 1,798 invitations to apply to candidates who may qualify under the Ontario Workforce Priority stream. Candidates must currently reside in Canada with a valid work or study permit and have a minimum of 12 months experience with the job offer employer.
+On December 1, 2026, we issued 1,798 invitations to apply to candidates who may qualify under the Ontario Workforce Priority stream. Candidates must currently reside in Canada with a valid work or study permit and have a minimum of 13 months experience with the job offer employer.
 Candidates with a score of 97 and a job offer in one of the following TEER 0–3 National Occupational Classification (NOC) codes received an invitation to apply:
 NOC 00012 — Senior managers — financial, communications and other business services
 NOC 00014 — Senior managers — trade, broadcasting and other services, n.e.c.
@@ -1918,5 +1918,5 @@ OINP Home page
 2016 Program Updates
 2015 Program Updates
 2009-2014 Program Updates
-Updated: December 02, 2026
+Updated: December 04, 2026
 Published: January 05, 2026
