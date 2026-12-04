@@ -19,7 +19,7 @@
   "feeds": {
     "ircc-news": {
       "fails": 0,
-      "last_ok": "2026-12-03T04:56:24+00:00",
+      "last_ok": "2026-12-04T05:54:23+00:00",
       "seen": [
         "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/03/canada-launches-measures-to-support-those-impacted-by-domestic-natural-disasters.html",
         "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/04/celebrating-canadian-citizenship-unity-belonging-and-building-our-nation-together.html",
@@ -90,7 +90,7 @@
       ]
     }
   },
-  "heartbeat": "2026-11-26T22:18:48+00:00",
+  "heartbeat": "2026-12-04T05:54:30+00:00",
   "json": {
     "ee-rounds-data": {
       "fails": 0,
@@ -126,77 +126,77 @@
       ]
     }
   },
-  "last_run": "2026-12-03T04:56:33+00:00",
+  "last_run": "2026-12-04T05:54:30+00:00",
   "pages": {
     "cec": {
       "fails": 0,
       "hash": "4a61bf7107d615bbe3fd46bca85aba8bad9d42c5957f80a7810c532b87eb09c1",
-      "last_ok": "2026-12-03T04:56:11+00:00",
+      "last_ok": "2026-12-04T05:54:10+00:00",
       "modified": "2026-11-18",
       "since": "2026-11-18T21:23:55+00:00"
     },
     "crs-criteria": {
       "fails": 0,
       "hash": "0092917414c31806fb42b5fd00c64e734ab253029fed2b19e8f849821a541912",
-      "last_ok": "2026-12-03T04:56:14+00:00",
+      "last_ok": "2026-12-04T05:54:11+00:00",
       "modified": "2026-11-03",
       "since": "2026-11-03T17:49:39+00:00"
     },
     "ee-changes": {
       "fails": 0,
       "hash": "13bba5003a2f6850620f5a39522420d9eead24fd4f525444acc027636244c5cc",
-      "last_ok": "2026-12-03T04:56:08+00:00",
+      "last_ok": "2026-12-04T05:54:07+00:00",
       "modified": "2026-11-18",
       "since": "2026-11-18T21:23:54+00:00"
     },
     "ee-rounds": {
       "fails": 0,
       "hash": "a770b7eae9980be2cf681ae5017f450b493f02b5ddbf9770ef34ef57a1162a7e",
-      "last_ok": "2026-12-03T04:56:18+00:00",
+      "last_ok": "2026-12-04T05:54:17+00:00",
       "modified": "2026-10-16",
       "since": "2026-10-29T03:16:50+00:00"
     },
     "fee-changes": {
       "fails": 0,
       "hash": "0a1978837370b57377e49a4d7aa754d0779b7cd3a7d9f190c1ce1a6cbf176a09",
-      "last_ok": "2026-12-03T04:56:23+00:00",
+      "last_ok": "2026-12-04T05:54:22+00:00",
       "modified": null,
       "since": "2026-12-02T04:23:27+00:00"
     },
     "high-wage": {
       "fails": 0,
       "hash": "5516cdc3ecf486dd5100fc8428b31de2e7d6e3397308a1115511ea7e9f4b74c2",
-      "last_ok": "2026-12-03T04:56:15+00:00",
+      "last_ok": "2026-12-04T05:54:14+00:00",
       "modified": "2026-11-23",
       "since": "2026-11-23T20:09:00+00:00"
     },
     "oinp-owp": {
       "fails": 0,
       "hash": "3b457f1d7c622b39d6409662d57881220a448ce397fb0b01213173d939e52f45",
-      "last_ok": "2026-12-03T04:56:24+00:00",
+      "last_ok": "2026-12-04T05:54:22+00:00",
       "modified": "2026-11-18",
       "since": "2026-11-26T22:18:37+00:00"
     },
     "oinp-updates": {
       "fails": 0,
       "hash": "f2ea6385ad85b578642fdac0f4f54d52fafd99dc22e9ff5c3dc929ce90040e83",
-      "last_ok": "2026-12-03T04:56:23+00:00",
+      "last_ok": "2026-12-04T05:54:22+00:00",
       "modified": "2026-12-02",
       "since": "2026-12-03T04:56:23+00:00"
     },
     "pgwp": {
       "fails": 0,
       "hash": "203e4867bc1076cf8bf5ca951a55f30b793414897c3af240e2c87b5028efc14b",
-      "last_ok": "2026-12-03T04:56:20+00:00",
+      "last_ok": "2026-12-04T05:54:20+00:00",
       "modified": "2026-06-24",
       "since": "2026-10-29T03:16:51+00:00"
     },
     "wp-expired": {
       "fails": 0,
-      "hash": "ca8c5d504221f4aed96e2a38221ca1f8c512bf42ba5b13e0f385a76ca24e3af1",
-      "last_ok": "2026-12-03T04:56:23+00:00",
+      "hash": "d98d7f167e84d7e4c3ad711908e7fb7d5467ac617c9f24090215592d49396c31",
+      "last_ok": "2026-12-04T05:54:21+00:00",
       "modified": "2026-11-30",
-      "since": "2026-12-01T06:48:48+00:00"
+      "since": "2026-12-04T05:54:21+00:00"
     }
   },
   "started": "2026-10-29T03:16:57+00:00"
