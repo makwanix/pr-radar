@@ -9,7 +9,6 @@ Changes to Express Entry job offers and how we calculate your score
 As of November 3, 2026, we’ve
 changed how points are awarded for Canadian work experience and valid job offers
 removed Labour Market Impact Assessment (LMIA) requirements and LMIA-exemption requirements for all Express Entry job offers
-The system is recalculating points in existing profiles, which could take up to 2 weeks. During this time, we’ll pause invitation rounds and will start again when it’s complete.
 If you have a valid job offer and haven’t included it in your profile
 If you have a valid job offer and haven’t included it yet, you should update your profile.
 Although an LMIA is no longer required for job offers, our online system does not yet reflect this change and may ask for LMIA information. It is important to follow the instructions when updating your profile to ensure your job offer is accepted without an LMIA.
