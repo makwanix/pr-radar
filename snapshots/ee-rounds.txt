@@ -6,8 +6,6 @@ Previous rounds of invitations
 How the rounds work
 Types of rounds of invitations
 Latest round
-We’ve resolved an issue affecting invitations for the Express Entry Canadian experience class round (from December 9, 2026).
-If you were eligible, you should have now been invited.
 Date and time:
 CRS score of lowest-ranked candidate invited:
 Number of invitations issued:
@@ -71,4 +69,4 @@ Find out how category-based rounds of invitations work
 Candidates with a provincial or territorial nomination
 We’ll continue to invite candidates with a provincial or territorial nomination through general and Provincial Nominee Program-specific rounds.
 Page details
-2026-12-16
+2026-12-21
